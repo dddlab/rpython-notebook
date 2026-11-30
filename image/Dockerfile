@@ -8,7 +8,7 @@ FROM quay.io/jupyter/scipy-notebook
 # If you do switch to root, always be sure to add a "USER ${NB_UID}" command
 # at the end of the file to ensure the image runs as a unprivileged user by default.
 
-LABEL maintainer="Jupyter Project <jupyter@googlegroups.com>"
+LABEL maintainer="Sang-Yun Oh <syoh@ucsb.edu>"
 
 # Fix: https://github.com/hadolint/hadolint/wiki/DL4006
 # Fix: https://github.com/koalaman/shellcheck/wiki/SC3014
